@@ -1,0 +1,4 @@
+originals/
+processed/
+__pycache__/
+*.pyc
