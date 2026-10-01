@@ -281,13 +281,53 @@ function initReveal() {
   document.querySelectorAll('.artwork').forEach((el) => io.observe(el));
 }
 
-// ---------- header scrolled state ----------
+// ---------- header scrolled state (IntersectionObserver, no scroll listener) ----------
 
 function initHeaderScroll() {
   const header = document.querySelector('.site-header');
-  const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 8);
-  window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
+  const sentinel = document.getElementById('header-sentinel');
+  const io = new IntersectionObserver(
+    ([entry]) => header.classList.toggle('scrolled', !entry.isIntersecting),
+    { threshold: 0, rootMargin: '-8px 0px 0px 0px' }
+  );
+  io.observe(sentinel);
+}
+
+// ---------- gallery masonry (true row-span from rendered image height) ----------
+
+function layoutMasonry() {
+  const gallery = galleryEl;
+  const styles = getComputedStyle(gallery);
+  const rowHeight = parseFloat(styles.getPropertyValue('grid-auto-rows')) || 8;
+  const rowGap = parseFloat(styles.getPropertyValue('row-gap')) || 0;
+
+  items.forEach((it) => {
+    const frame = it.root.querySelector('.artwork-frame');
+    const label = it.root.querySelector('.artwork-label');
+    const totalHeight = frame.getBoundingClientRect().height + label.getBoundingClientRect().height + 16;
+    const span = Math.ceil((totalHeight + rowGap) / (rowHeight + rowGap));
+    it.root.style.gridRowEnd = `span ${span}`;
+  });
+}
+
+function initMasonry() {
+  let pending = false;
+  const schedule = () => {
+    if (pending) return;
+    pending = true;
+    requestAnimationFrame(() => {
+      layoutMasonry();
+      pending = false;
+    });
+  };
+
+  items.forEach((it) => {
+    if (it.img.complete) schedule();
+    else it.img.addEventListener('load', schedule, { once: true });
+  });
+
+  window.addEventListener('resize', schedule, { passive: true });
+  schedule();
 }
 
 // ---------- init ----------
@@ -299,3 +339,4 @@ setLang(stored && SUPPORTED.includes(stored) ? stored : 'ru');
 
 initReveal();
 initHeaderScroll();
+initMasonry();

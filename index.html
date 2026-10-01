@@ -7,7 +7,7 @@
 <meta name="description" content="Vasya Berezin — painting and drawing. A portfolio of works, available to view and inquire about.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Work+Sans:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Space+Grotesk:wght@400;500;600&family=Work+Sans:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -21,30 +21,43 @@
   </nav>
 </header>
 
+<div class="header-sentinel" id="header-sentinel"></div>
+
 <main id="top">
 
   <section class="hero">
-    <p class="hero-kicker" data-i18n="kicker">Живопись и рисунок</p>
-    <h1 class="hero-name">Vasya Berezin</h1>
-    <a class="hero-scroll" href="#works" data-i18n-aria="scrollAria" aria-label="Смотреть работы">
-      <span data-i18n="scrollLabel">Работы</span>
-      <svg width="14" height="20" viewBox="0 0 14 20" fill="none" aria-hidden="true">
-        <path d="M7 1V19M7 19L1 13M7 19L13 13" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-    </a>
+    <img class="hero-bg" src="web/17-nochnaya-derevnya.jpg" alt="" aria-hidden="true" fetchpriority="high">
+    <div class="hero-scrim" aria-hidden="true"></div>
+    <div class="hero-content">
+      <p class="hero-kicker" data-i18n="kicker">Живопись и рисунок</p>
+      <h1 class="hero-name">Vasya Berezin</h1>
+      <a class="hero-cta" href="#works" data-i18n-aria="scrollAria" aria-label="Смотреть работы">
+        <span data-i18n="scrollLabel">Работы</span>
+        <svg width="15" height="11" viewBox="0 0 15 11" fill="none" aria-hidden="true">
+          <path d="M1 5.5H14M14 5.5L9.5 1M14 5.5L9.5 10" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
   </section>
 
   <section id="works" class="works">
     <div class="works-head">
-      <p class="eyebrow" data-i18n="worksEyebrow">Работы</p>
-      <p class="works-count">01&ndash;22</p>
+      <h2 class="section-title" data-i18n="worksEyebrow">Работы</h2>
+      <p class="works-count">01-22</p>
     </div>
     <div class="gallery" id="gallery"></div>
   </section>
 
   <section id="about" class="about">
-    <p class="eyebrow" data-i18n="aboutEyebrow">Об художнике</p>
-    <p class="about-bio" id="about-bio"></p>
+    <div class="about-grid">
+      <div class="about-portrait">
+        <img src="web/19-masterskaya.jpg" alt="Vasya Berezin — The Studio" loading="lazy">
+      </div>
+      <div class="about-copy">
+        <h2 class="section-title" data-i18n="aboutEyebrow">Об художнике</h2>
+        <p class="about-bio" id="about-bio"></p>
+      </div>
+    </div>
   </section>
 
 </main>
