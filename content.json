@@ -13,18 +13,18 @@
       "slug": "01-zelenyi-chelovek",
       "title": { "ru": "Зелёный человек", "en": "Green Man", "fr": "L'homme vert" },
       "desc": {
-        "ru": "Портрет крупным планом: лицо цвета охры на фоне зелёной рубашки и жёлто-голубого неба, сердце — прямо на груди.",
-        "en": "A close portrait — an ochre face against a green shirt and a yellow-blue sky, with a heart painted straight onto the chest.",
-        "fr": "Un portrait en gros plan — un visage ocre sur un fond de chemise verte et de ciel jaune et bleu, un cœur peint à même la poitrine."
+        "ru": "Портрет крупным планом: тёмно-красное лицо под жёлтой короной, зелёная рубашка с сердцем на груди, позади жёлтое поле и синее небо.",
+        "en": "A close portrait: a dark red face under a yellow crown, a green shirt with a heart on the chest, a yellow field and blue sky behind.",
+        "fr": "Un portrait en gros plan : un visage rouge sombre sous une couronne jaune, une chemise verte avec un cœur sur la poitrine, derrière un champ jaune et un ciel bleu."
       }
     },
     {
       "slug": "02-sushchestvo",
       "title": { "ru": "Существо", "en": "Creature", "fr": "La créature" },
       "desc": {
-        "ru": "Фигура в тёмно-розовом одеянии несёт тяжёлый тёмный сосуд; цветы прорастают прямо из головы.",
-        "en": "A figure in a dusky pink garment carries a heavy dark vessel; flowers grow straight out of its head.",
-        "fr": "Une silhouette en vêtement rose sombre porte un lourd vase sombre ; des fleurs poussent directement de sa tête."
+        "ru": "Розовый зверь, похожий на собаку, с оскаленной пастью шагает по траве среди цветов; подпись Vasya Berezin обведена синим овалом.",
+        "en": "A pink dog-like beast with bared teeth strides across the grass among flowers; the signature Vasya Berezin is circled in a blue oval.",
+        "fr": "Une bête rose, proche d'un chien, crocs découverts, traverse l'herbe parmi les fleurs ; la signature Vasya Berezin est entourée d'un ovale bleu."
       }
     },
     {
@@ -58,81 +58,81 @@
       "slug": "06-kuvshin-v-tumane",
       "title": { "ru": "Кувшин в тумане", "en": "Jug in the Mist", "fr": "Cruche dans la brume" },
       "desc": {
-        "ru": "Приглушённая палитра розового и серого; фигура несёт тёмный кувшин через размытый пейзаж.",
-        "en": "A muted palette of pink and grey; a figure carries a dark jug through a blurred landscape.",
-        "fr": "Une palette feutrée de rose et de gris ; une silhouette porte une cruche sombre à travers un paysage flou."
+        "ru": "Зверь, очерченный чёрной пастелью, стоит на лоскутах розового, голубого, жёлтого и оранжевого.",
+        "en": "A beast outlined in black pastel stands over patches of pink, blue, yellow and orange.",
+        "fr": "Une bête tracée au pastel noir se tient sur des taches de rose, de bleu, de jaune et d'orange."
       }
     },
     {
       "slug": "07-profil-v-zelenom",
       "title": { "ru": "Профиль в зелёном", "en": "Profile in Green", "fr": "Profil dans le vert" },
       "desc": {
-        "ru": "Профиль, вылепленный густыми чёрными мазками, растворяется в зелёном фоне.",
-        "en": "A profile built from thick black strokes, dissolving into a green background.",
-        "fr": "Un profil façonné à coups de noir épais, se dissolvant dans un fond vert."
+        "ru": "Лес под голубым небом: зелёные деревья и в центре тёмный, почти чёрный ствол с бурой кроной.",
+        "en": "A wood under a pale blue sky: green trees and, at the center, a dark, almost black trunk with a brown crown.",
+        "fr": "Un bois sous un ciel bleu clair : des arbres verts et, au centre, un tronc sombre, presque noir, à la couronne brune."
       }
     },
     {
       "slug": "08-portret-v-ogne",
       "title": { "ru": "Портрет в огне", "en": "Portrait on Fire", "fr": "Portrait en feu" },
       "desc": {
-        "ru": "Лицо цвета обожжённой глины под жёлтой короной волос — прямой, почти детский взгляд.",
-        "en": "A face the color of scorched clay under a yellow crown of hair — a direct, almost childlike gaze.",
-        "fr": "Un visage couleur d'argile brûlée sous une couronne de cheveux jaunes — un regard direct, presque enfantin."
+        "ru": "Чёрным спреем по мраморному рыже-красному фону: морда, похожая на кошачью, с глазами в лучах ресниц, тяжёлым носом и усами.",
+        "en": "Black spray paint over a marbled rust-red ground: a cat-like face with ray-lashed eyes, a heavy nose and whiskers.",
+        "fr": "Bombe noire sur un fond marbré rouille : une tête de chat, aux yeux cernés de cils en rayons, au nez massif et aux moustaches."
       }
     },
     {
       "slug": "09-blednyi-natyurmort",
       "title": { "ru": "Бледный натюрморт", "en": "Pale Still Life", "fr": "Nature morte pâle" },
       "desc": {
-        "ru": "Горшок с цветами, едва тронутый охрой и зелёным — натюрморт на грани исчезновения.",
-        "en": "A pot of flowers barely touched with ochre and green — a still life on the edge of disappearing.",
-        "fr": "Un pot de fleurs à peine touché d'ocre et de vert — une nature morte à la limite de la disparition."
+        "ru": "Две большие птицы, нарисованные красным и чёрным, смотрят друг на друга, а над ними зелёный танк.",
+        "en": "Two large birds drawn in red and black face each other, with a green tank above them.",
+        "fr": "Deux grands oiseaux tracés en rouge et noir se font face, un char vert au-dessus d'eux."
       }
     },
     {
       "slug": "10-figury-na-trave",
       "title": { "ru": "Фигуры на траве", "en": "Figures on the Grass", "fr": "Silhouettes sur l'herbe" },
       "desc": {
-        "ru": "Несколько тел, сплетённых в охре и чёрном, среди зелёной травы и белого фона.",
-        "en": "Several bodies intertwined in ochre and black, set against green grass and a white ground.",
-        "fr": "Plusieurs corps entrelacés dans l'ocre et le noir, sur fond d'herbe verte et de blanc."
+        "ru": "Городская улица в синих тонах: дома с окнами, деревья и прохожие на бледном листе.",
+        "en": "A city street in shades of blue: houses with windows, trees and passers-by on a pale sheet.",
+        "fr": "Une rue de ville dans les tons bleus : maisons aux fenêtres, arbres et passants sur une feuille pâle."
       }
     },
     {
       "slug": "11-sushchestvo-v-cvete",
       "title": { "ru": "Существо в цвете", "en": "Creature in Color", "fr": "Créature en couleur" },
       "desc": {
-        "ru": "В центре холста, среди пастельных пятен, сжимается тёмное, почти нечитаемое существо.",
-        "en": "At the center of the canvas, among pastel patches, a dark, almost illegible creature curls up.",
-        "fr": "Au centre de la toile, parmi des taches pastel, une créature sombre et presque illisible se love."
+        "ru": "Красные крыши, чёрная решётка ограды и одинокая тёмная фигура на сером фоне.",
+        "en": "Red roofs, the black bars of a railing and a lone dark figure against grey.",
+        "fr": "Des toits rouges, les barreaux noirs d'une grille et une silhouette sombre et solitaire sur fond gris."
       }
     },
     {
       "slug": "12-derevo-i-zver",
       "title": { "ru": "Дерево и зверь", "en": "Tree and Beast", "fr": "L'arbre et la bête" },
       "desc": {
-        "ru": "Пейзаж с деревьями и тёмным силуэтом, который прячется в листве, — то ли зверь, то ли тень.",
-        "en": "A landscape of trees with a dark silhouette hiding in the foliage — beast or shadow, unclear.",
-        "fr": "Un paysage d'arbres avec une silhouette sombre cachée dans le feuillage — bête ou ombre, on ne sait."
+        "ru": "Плотная чёрная масса, похожая на гору, под синим небом с оранжевыми и жёлтыми всполохами.",
+        "en": "A dense black mass, like a mountain, under a blue sky with bursts of orange and yellow.",
+        "fr": "Une masse noire et dense, comme une montagne, sous un ciel bleu traversé d'orange et de jaune."
       }
     },
     {
       "slug": "13-proyavlenie",
       "title": { "ru": "Проявление", "en": "Manifestation", "fr": "Manifestation" },
       "desc": {
-        "ru": "Фигура проступает из зелёного фона резкими чёрными линиями, будто проявляется на плёнке.",
-        "en": "A figure emerges from a green ground in sharp black lines, as if developing on film.",
-        "fr": "Une silhouette émerge d'un fond vert par des lignes noires nettes, comme en train de se développer sur une pellicule."
+        "ru": "Женщина в красном топе держит перед собой синюю вазу; за ней розово-серые пятна и полоса жёлто-зелёной земли.",
+        "en": "A woman in a red top holds a blue vase in front of her, with pink and grey patches behind and a strip of yellow-green ground.",
+        "fr": "Une femme en haut rouge tient devant elle un vase bleu, sur un fond de taches roses et grises au-dessus d'une bande de terre jaune et verte."
       }
     },
     {
       "slug": "14-krasnaya-vspyshka",
       "title": { "ru": "Красная вспышка", "en": "Red Flash", "fr": "Éclair rouge" },
       "desc": {
-        "ru": "Фигура с поднятыми руками, будто пойманная вспышкой, — красный и чёрный спрей поверх мраморного охристого фона.",
-        "en": "A figure with raised arms, as if caught in a flash — red and black spray paint over a marbled ochre ground.",
-        "fr": "Une silhouette bras levés, comme saisie par un éclair — spray rouge et noir sur un fond ocre marbré."
+        "ru": "Чёрно-белая сетка из девяти пронумерованных клеток: окна, фигуры, лица; в одной надпись LAPIN.",
+        "en": "A black and white grid of nine numbered panels with windows, figures and faces; one is marked LAPIN.",
+        "fr": "Une grille noir et blanc de neuf cases numérotées : fenêtres, silhouettes, visages ; l'une porte le mot LAPIN."
       }
     },
     {
