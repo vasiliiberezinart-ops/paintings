@@ -56,7 +56,7 @@
     },
     {
       "slug": "06-kuvshin-v-tumane",
-      "title": { "ru": "Кувшин в тумане", "en": "Jug in the Mist", "fr": "Cruche dans la brume" },
+      "title": { "ru": "Существо в цвете", "en": "Creature in Color", "fr": "Créature en couleurs" },
       "desc": {
         "ru": "Зверь, очерченный чёрной пастелью, стоит на лоскутах розового, голубого, жёлтого и оранжевого.",
         "en": "A beast outlined in black pastel stands over patches of pink, blue, yellow and orange.",
@@ -65,7 +65,7 @@
     },
     {
       "slug": "07-profil-v-zelenom",
-      "title": { "ru": "Профиль в зелёном", "en": "Profile in Green", "fr": "Profil dans le vert" },
+      "title": { "ru": "Дерево и зверь", "en": "Tree and Beast", "fr": "L'arbre et la bête" },
       "desc": {
         "ru": "Лес под голубым небом: зелёные деревья и в центре тёмный, почти чёрный ствол с бурой кроной.",
         "en": "A wood under a pale blue sky: green trees and, at the center, a dark, almost black trunk with a brown crown.",
@@ -83,7 +83,7 @@
     },
     {
       "slug": "09-blednyi-natyurmort",
-      "title": { "ru": "Бледный натюрморт", "en": "Pale Still Life", "fr": "Nature morte pâle" },
+      "title": { "ru": "Птицы и танк", "en": "Birds and Tank", "fr": "Oiseaux et char" },
       "desc": {
         "ru": "Две большие птицы, нарисованные красным и чёрным, смотрят друг на друга, а над ними зелёный танк.",
         "en": "Two large birds drawn in red and black face each other, with a green tank above them.",
@@ -92,7 +92,7 @@
     },
     {
       "slug": "10-figury-na-trave",
-      "title": { "ru": "Фигуры на траве", "en": "Figures on the Grass", "fr": "Silhouettes sur l'herbe" },
+      "title": { "ru": "Синяя улица", "en": "Blue Street", "fr": "Rue bleue" },
       "desc": {
         "ru": "Городская улица в синих тонах: дома с окнами, деревья и прохожие на бледном листе.",
         "en": "A city street in shades of blue: houses with windows, trees and passers-by on a pale sheet.",
@@ -101,7 +101,7 @@
     },
     {
       "slug": "11-sushchestvo-v-cvete",
-      "title": { "ru": "Существо в цвете", "en": "Creature in Color", "fr": "Créature en couleur" },
+      "title": { "ru": "За оградой", "en": "Behind the Railing", "fr": "Derrière la grille" },
       "desc": {
         "ru": "Красные крыши, чёрная решётка ограды и одинокая тёмная фигура на сером фоне.",
         "en": "Red roofs, the black bars of a railing and a lone dark figure against grey.",
@@ -110,7 +110,7 @@
     },
     {
       "slug": "12-derevo-i-zver",
-      "title": { "ru": "Дерево и зверь", "en": "Tree and Beast", "fr": "L'arbre et la bête" },
+      "title": { "ru": "Чёрная гора", "en": "Black Mountain", "fr": "Montagne noire" },
       "desc": {
         "ru": "Плотная чёрная масса, похожая на гору, под синим небом с оранжевыми и жёлтыми всполохами.",
         "en": "A dense black mass, like a mountain, under a blue sky with bursts of orange and yellow.",
@@ -119,7 +119,7 @@
     },
     {
       "slug": "13-proyavlenie",
-      "title": { "ru": "Проявление", "en": "Manifestation", "fr": "Manifestation" },
+      "title": { "ru": "Кувшин в тумане", "en": "Jug in the Mist", "fr": "Cruche dans la brume" },
       "desc": {
         "ru": "Женщина в красном топе держит перед собой синюю вазу; за ней розово-серые пятна и полоса жёлто-зелёной земли.",
         "en": "A woman in a red top holds a blue vase in front of her, with pink and grey patches behind and a strip of yellow-green ground.",
@@ -128,7 +128,7 @@
     },
     {
       "slug": "14-krasnaya-vspyshka",
-      "title": { "ru": "Красная вспышка", "en": "Red Flash", "fr": "Éclair rouge" },
+      "title": { "ru": "Девять клеток", "en": "Nine Squares", "fr": "Neuf cases" },
       "desc": {
         "ru": "Чёрно-белая сетка из девяти пронумерованных клеток: окна, фигуры, лица; в одной надпись LAPIN.",
         "en": "A black and white grid of nine numbered panels with windows, figures and faces; one is marked LAPIN.",
